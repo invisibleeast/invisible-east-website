@@ -4,7 +4,7 @@ from django.utils.translation import gettext_lazy as _
 
 
 # Version of this project (see: https://semver.org/)
-VERSION = '2.2.1'
+VERSION = '2.2.2'
 
 
 # Build paths inside the project like this: os.path.join(BASE_DIR, ...)
@@ -31,6 +31,7 @@ INSTALLED_APPS = [
     'django_recaptcha',
     'embed_video',
     'debug_toolbar',
+    'shapely',
     'ckeditor',
     'ckeditor_uploader',
     'django_admin_listfilter_dropdown',
